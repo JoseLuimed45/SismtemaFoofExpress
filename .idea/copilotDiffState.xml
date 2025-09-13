@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/kotlin/Producto.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/kotlin/Producto.kt" />
+              <option name="originalContent" value="open class Producto(&#10;    var nombre: String,&#10;    open var precioBase: Int,&#10;    var categoria: String,&#10;    var tiempoPreparacionMin: Int&#10;)&#10;{&#10;    open fun  precioFinal(): Int = precioBase&#10;&#10;    override fun toString(): String {&#10;        return &quot;$nombre ($categoria): ${precioFinal().clp()}&quot;&#10;    }&#10;}&#10;// Extensión para mostrar CLP con separador de miles&#10;fun Int.clp(): String {&#10;    val nf = java.text.NumberFormat.getInstance(java.util.Locale(&quot;es&quot;, &quot;CL&quot;))&#10;    return &quot;$&quot; + nf.format(this)&#10;}" />
+              <option name="updatedContent" value="open class Producto(&#10;    var nombre: String,&#10;    open var precioBase: Int,&#10;    var categoria: String,&#10;    var tiempoPreparacionMin: Int&#10;)&#10;{&#10;    open fun  precioFinal(): Int = precioBase&#10;&#10;    override fun toString(): String {&#10;        return &quot;$nombre ($categoria): ${precioFinal().clp()}&quot;&#10;    }&#10;}&#10;// Extensión para mostrar CLP con separador de miles&#10;fun Int.clp(): String {&#10;    val nf = java.text.NumberFormat.getInstance(java.util.Locale(&quot;es&quot;, &quot;CL&quot;))&#10;    return &quot;$&quot; + nf.format(this)&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
